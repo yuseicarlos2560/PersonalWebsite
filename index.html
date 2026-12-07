@@ -3,750 +3,319 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos Gustavo Salas Flores | Product & Tech</title>
-    <script>
-    (function () {
-        var t = new URLSearchParams(location.search).get('theme');
-        if (t === 'off') { localStorage.removeItem('pref-theme'); t = null; }
-        else if (t) { localStorage.setItem('pref-theme', t); }
-        else { t = localStorage.getItem('pref-theme'); }
-        if (t) { document.documentElement.setAttribute('data-theme', t); }
-    })();
-    </script>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Carlos Salas Flores — former AWS software engineer and BNU economics researcher building data-driven products with measurable business impact.">
+    <meta name="theme-color" content="#f9f9fa">
+    <meta property="og:title" content="Carlos Salas Flores — Product & Technology">
+    <meta property="og:description" content="Engineering depth. Product judgment. Measurable impact.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cgsalas.com/">
+    <meta property="og:image" content="https://cgsalas.com/img/carlos-portrait.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://cgsalas.com/">
+    <title>Carlos Salas Flores — Product & Technology</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<nav class="navigation-bar">
-    <div class="navigation__container">
-        <a href="#" class="logo">CS<span>.</span></a>
-        <div class="nav-right">
-            <div class="nav-actions">
-                <div class="switch-container">
-                    <span class="switch-label en-label active">EN</span>
-                    <label class="switch">
-                        <input type="checkbox" id="lang-toggle-checkbox">
-                        <span class="slider round"></span>
-                    </label>
-                    <span class="switch-label zh-label">中文</span>
-                </div>
-                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
-                    <span class="hamburger"></span>
-                </button>
+<a class="skip-link" href="#main-content" data-key="accessibility__skip">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Carlos Salas Flores — Home">CS <span>//</span> 01</a>
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+            <a href="#about" data-key="nav__about">About</a>
+            <a href="#case-studies" data-key="nav__case-studies">Case Studies</a>
+            <a href="#experience" data-key="nav__experience">Experience</a>
+            <a href="#projects" data-key="nav__projects">Projects</a>
+            <a href="#publications" data-key="nav__research">Research</a>
+            <a href="#contact" data-key="nav__contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <div class="language-switch" role="group" aria-label="Language selection">
+                <button type="button" data-language="en" aria-pressed="true">EN</button>
+                <span aria-hidden="true">/</span>
+                <button type="button" data-language="zh" aria-pressed="false">中文</button>
             </div>
-            <div class="menu" id="menu">
-                <a data-key="nav__home" href="#home">Home</a>
-                <a data-key="nav__case-studies" href="#case-studies">Case Studies</a>
-                <a data-key="nav__projects" href="#projects">Projects</a>
-                <a data-key="nav__about" href="#about">About</a>
-                <a data-key="nav__experience" href="#experience">Experience</a>
-                <a data-key="nav__contact" href="#contact">Contact</a>
-            </div>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span data-key="nav__menu">Menu</span><span class="menu-symbol" aria-hidden="true">+</span>
+            </button>
         </div>
     </div>
-</nav>
+</header>
 
-<section class="home" id="home">
-    <div class="hero-bg"></div>
-    <div class="home__container">
-        <div class="home__content">
-            <h1 data-key="hello__greet" class="hello">Hi, I am <strong>Carlos</strong></h1>
-            <div class="title__container">
-                <h2 data-key="hello__l1" class="title">BNU Business School student</h2>
-                <h2 data-key="hello__l2" class="title">Experienced <strong>Software Engineer</strong> & Product Specialist</h2>
+<main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+        <canvas id="hero-network" aria-hidden="true"></canvas>
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <p class="eyebrow hero-eyebrow" data-key="hero__eyebrow">FORMER AWS ENGINEER · BNU WORLD ECONOMICS</p>
+                <h1 id="hero-title" data-key="hello__greet">Hi, I am <strong>Carlos</strong></h1>
+                <div class="title__container">
+                    <h2 data-key="hello__l1">Business Graduate Student at <strong>BNU</strong></h2>
+                    <h2 data-key="hello__l2">Experienced <strong>Software Engineer</strong> &amp; Product Specialist</h2>
+                </div>
+                <p class="hero-intro" data-key="hero__tagline">Bridging deep technical engineering with strategic product thinking.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#case-studies"><span data-key="hero__work">Explore selected impact</span><span aria-hidden="true">↓</span></a>
+                    <a class="button button-secondary" href="docs/CarlosSalasCV.pdf" target="_blank" rel="noopener noreferrer"><span data-key="hero__cv">Download CV</span><span aria-hidden="true">↗</span></a>
+                </div>
             </div>
-            <div class="hero-btns">
-                <a href="#case-studies" class="btn-primary" data-key="nav__case-studies">Case Studies</a>
-                <a href="docs/CarlosSalasCV.pdf" target="_blank" class="btn-outline btn-cv" data-key="hero__cv"><i class="fas fa-file-pdf"></i> Download CV</a>
+            <div class="hero-meta">
+                <p class="availability"><span class="status-dot" aria-hidden="true"></span><span data-key="hero__status">OPEN TO PRODUCT ROLES // TECH & FINANCE</span></p>
+                <p class="canvas-hint" data-key="hero__network-hint">MOVE TO CONNECT // CLICK TO ADD A NODE</p>
             </div>
         </div>
+    </section>
 
-        <div class="home__images">
-            <div class="image-col col-1">
-                <div class="img-wrapper small" data-parallax="1"><img src="img/IMG_6199.JPG" alt="Dance"></div>
+    <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+            <div class="section-heading">
+                <div><span class="section-index">01 //</span><h2 id="about-title" data-key="about__header">Core Expertise</h2></div>
+                <p data-key="hero__tagline">Bridging deep technical engineering with strategic product thinking.</p>
             </div>
-            <div class="image-col col-2">
-                <div class="img-wrapper main" data-parallax="2"><img src="img/IMG_7262.jpg" alt="Beijing"></div>
-            </div>
-            <div class="image-col col-3">
-                <div class="img-wrapper small" data-parallax="1"><img src="img/IMG_3921.jpg" alt="Seattle"></div>
-                <div class="img-wrapper small" data-parallax="3"><img src="img/IMG_6490.jpg" alt="Study"></div>
-            </div>
-        </div>
-    </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
-        <span class="scroll-text" data-key="scroll__text">Scroll</span>
-    </a>
-</section>
-
-<section class="about section" id="about">
-    <div class="container">
-        <h2 class="section-title" data-key="about__header">What I Do</h2>
-        <div class="about__grid">
-            <div class="about__card" data-card="1">
-                <span class="card-badge">01</span>
-                <div class="card-icon">
-                    <i class="fas fa-chart-line"></i>
-                </div>
-                <h3 data-key="about__data-driven__title">Data-Driven Decisions</h3>
-                <p data-key="about__data-driven__content">Transforming complex data into clear, measurable financial improvements.</p>
-            </div>
-            <div class="about__card" data-card="2">
-                <span class="card-badge">02</span>
-                <div class="card-icon">
-                    <i class="fas fa-microchip"></i>
-                </div>
-                <h3 data-key="about__ai-business__title">AI for Business</h3>
-                <p data-key="about__ai-business__content">Leading AI projects from conception to production deployment with measurable impact.</p>
-            </div>
-            <div class="about__card" data-card="3">
-                <span class="card-badge">03</span>
-                <div class="card-icon">
-                    <i class="fas fa-users-gear"></i>
-                </div>
-                <h3 data-key="about__cross-func__title">Cross-Functional</h3>
-                <p data-key="about__cross-func__content">Aligning specialized departments on project milestones and long-term delivery.</p>
-            </div>
-            <div class="about__card" data-card="4">
-                <span class="card-badge">04</span>
-                <div class="card-icon">
-                    <i class="fas fa-globe-americas"></i>
-                </div>
-                <h3 data-key="about__global__title">Global Perspective</h3>
-                <p data-key="about__global__content">Communicating across cultures for seamless collaboration and product development.</p>
-            </div>
-        </div>
-        <div class="trusted-by">
-            <p class="trusted-by__label" data-key="trusted__label">Trusted experience from</p>
-            <div class="trusted-by__logos">
-                <span class="trusted-logo">AWS</span>
-                <span class="trusted-separator">·</span>
-                <span class="trusted-logo">Duke University</span>
-                <span class="trusted-separator">·</span>
-                <span class="trusted-logo" data-key="trusted__bnu">Beijing Normal University</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="experience section" id="experience">
-    <div class="container">
-        <div class="exp-header">
-            <h2 class="section-title" data-key="experience__about_me">About Me</h2>
-            <p data-key="experience__intro_l1">
-                I am a Master’s researcher at Beijing Normal University
-                Business School and a former <strong>AWS Software Engineer</strong>.
-                <br>
-                At Amazon, I led <strong>AI</strong> and <strong>Data Science</strong>
-                initiatives in <strong>fraud detection</strong> and
-                <strong>consumer behavior</strong>, where I discovered my true edge:
-                bridging the gap between technical engineering and business strategy.
-                <br>
-                I am currently <strong>looking for Product-related positions</strong>
-                in the <strong>technology</strong> or <strong>finance</strong> sectors.
-            </p>
-        </div>
-
-        <div class="exp-grid">
-            <div class="exp-left">
-                <h3 class="sub-title" data-key="education__header">Education</h3>
-
-                <div class="timeline-item">
-                    <h4 data-key="school_1__name_l1">Beijing Normal University</h4>
-                    <p data-key="school_1__subtitle">Master in World Economics</p>
-                    <div class="item-meta">
-                        <span class="location"><i class="fas fa-map-marker-alt"></i> Beijing, China</span>
-                        <span class="gpa">GPA: 3.8/4.0</span>
-                    </div>
-                    <span class="date">Sep 2025 - Jun 2027</span>
-                </div>
-
-                <div class="timeline-item">
-                    <h4 data-key="school_2__name">Duke Kunshan University</h4>
-                    <p data-key="school_2__subtitle">B.Sc. in Data Science</p>
-                    <div class="item-meta">
-                        <span class="location"><i class="fas fa-map-marker-alt"></i> Kunshan, China</span>
-                        <span class="gpa">GPA: 3.6/4.0</span>
-                    </div>
-                    <span class="date">Sep 2019 - May 2023</span>
-                </div>
-
-                <div class="timeline-item">
-                    <h4 data-key="school_3__name">Duke University</h4>
-                    <p data-key="school_3__subtitle">B.Sc. in Interdisciplinary Studies</p>
-                    <div class="item-meta">
-                        <span class="location"><i class="fas fa-map-marker-alt"></i> Durham, NC, USA</span>
-                        <span class="gpa">GPA: 3.6/4.0</span>
-                    </div>
-                    <span class="date">Sep 2019 - May 2023</span>
-                </div>
-            </div>
-            <div class="exp-right">
-                <h3 class="sub-title" data-key="professional__header">Professional Experience</h3>
-
-                <div class="timeline-item highlight">
-                    <h4 data-key="professional__1__company">Amazon Web Services</h4>
-                    <p data-key="professional__1__title">Software Development Engineer</p>
-                    <span class="date">Seattle, USA | Jul 2023 - Sep 2025</span>
-                    <ul class="exp-list">
-                        <li data-key="professional__1__bp1">
-                            Used Python and SQL to detect anomalies across large-scale usage datasets, uncovering a
-                            &sim;$500K billing discrepancy. Validated the impact through quantitative analysis and led
-                            a cross-functional remediation effort with Finance and Engineering.
-                        </li>
-                        <li data-key="professional__1__bp2">
-                            Built and back-tested time-series forecasting models in Python; applied feature engineering
-                            on telemetry data to improve cloud capacity monetization, reducing annual CapEx by &sim;$1.5M.
-                        </li>
-                        <li data-key="professional__1__bp3">
-                            Led cross-team execution for the launch of AWS Lambda Managed Instances — became the
-                            go-to subject matter expert, resolved blocking dependencies, and authored internal best
-                            practices that were adopted across the organization.
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="timeline-item highlight">
-                    <h4 data-key="professional__2__company">Duke Kunshan University</h4>
-                    <p data-key="professional__2__title">Data Science Research Assistant</p>
-                    <span class="date">Kunshan, PRC | Sep 2022 - May 2023</span>
-                    <ul class="exp-list">
-                        <li data-key="professional__2__bp1">
-                            Built and open-sourced a vision-language dataset of over 10 million
-                            text-image pairs to support model training and community research.
-                        </li>
-                        <li data-key="professional__2__bp2">
-                            Optimized a text-image alignment model by rethinking the training pipeline
-                            &mdash; cutting dataset size by 50%, training time from 12 to 5 days, and
-                            GPU usage by over 90% with less than 10% performance loss.
-                        </li>
-                        <li data-key="professional__2__bp3">
-                            Applied Deep Learning and Reinforcement Learning to build an automated asset
-                            management strategy for DeFi token markets.
-                        </li>
-                        <li data-key="professional__2__bp4">
-                            Validated the strategy through backtesting, achieving over 5% return on
-                            investment across historical market data.
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="timeline-item highlight">
-                    <h4 data-key="professional__3__company">Duke University</h4>
-                    <p data-key="professional__3__title">Research Assistant</p>
-                    <span class="date">Durham, NC, USA | Jun 2021 - Aug 2022</span>
-                    <ul class="exp-list">
-                        <li data-key="professional__3__bp1">Designed and analyzed survey data to identify barriers to social program enrollment for Hispanic immigrants.</li>
-                        <li data-key="professional__3__bp2">Created audience-friendly data visualizations and presented findings at a community-focused conference.</li>
-                    </ul>
+            <div class="about-layout">
+                <figure class="portrait-figure">
+                    <div class="media-frame" style="--photo: url('img/carlos-portrait.jpg')"><img src="img/carlos-portrait.jpg" alt="Carlos Salas Flores" data-alt-key="about__portrait-alt" width="1200" height="1500" loading="lazy"></div>
+                    <figcaption><span>CARLOS SALAS FLORES</span><span data-key="about__portrait-caption">BEIJING, CN // 2026</span></figcaption>
+                </figure>
+                <div class="expertise-list">
+                    <article class="expertise-row"><span class="row-index">01</span><div><h3 data-key="about__data-driven__title">Data-Driven Strategy</h3><p data-key="about__data-driven__content">Turning complex data into <strong>revenue and cost savings</strong>.</p></div></article>
+                    <article class="expertise-row"><span class="row-index">02</span><div><h3 data-key="about__ai-business__title">AI for Business</h3><p data-key="about__ai-business__content">Shipping <strong>AI products</strong> from 0 to 1 with measurable impact.</p></div></article>
+                    <article class="expertise-row"><span class="row-index">03</span><div><h3 data-key="about__cross-func__title">Cross-Functional Leadership</h3><p data-key="about__cross-func__content">Unblocking teams across Engineering, Finance, and Design.</p></div></article>
+                    <article class="expertise-row"><span class="row-index">04</span><div><h3 data-key="about__global__title">Global Perspective</h3><p data-key="about__global__content">Building products across cultures and time zones.</p></div></article>
+                    <div class="trusted-by"><p data-key="trusted__label">TRUSTED EXPERIENCE FROM</p><div><span>AWS</span><span>DUKE UNIVERSITY</span><span data-key="trusted__bnu">BEIJING NORMAL UNIVERSITY</span></div></div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="case-studies section" id="case-studies">
-    <div class="container">
-        <h2 class="section-title" data-key="case-studies__header">Product Case Studies</h2>
-        <p class="section-subtitle" data-key="case-studies__intro">Selected examples of how I identify business problems, drive cross-functional execution, and deliver measurable outcomes.</p>
-
-        <div class="case-studies__grid">
-            <!-- Case Study 1: Billing Anomaly -->
-            <div class="case-study-card">
-                <div class="case-study__header">
-                    <div class="case-study__meta">
-                        <span class="case-study__tag">AWS</span>
-                        <span class="case-study__tag">Data Analysis</span>
-                        <span class="case-study__tag">Finance</span>
-                    </div>
-                    <h3 data-key="case-study-1__title">Billing Anomaly Detection & Revenue Recovery</h3>
-                    <div class="case-study__metric">
-                        <span class="metric-value">~$500K</span>
-                        <span class="metric-label" data-key="case-study-1__metric">Recovered annually</span>
-                    </div>
+    <section class="section" id="case-studies" aria-labelledby="case-studies-title">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-index">02 //</span>
+                    <h2 id="case-studies-title" data-key="case-studies__header">Product Case Studies</h2>
                 </div>
-                <div class="case-study__body">
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__problem">Problem</h4>
-                        <p data-key="case-study-1__problem">AWS had a systemic billing discrepancy pattern across large-scale usage datasets with no systematic monitoring, leading to significant revenue leakage.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__role">My Role</h4>
-                        <p data-key="case-study-1__role">Led data analysis and remediation. Owned quantitative validation and cross-functional coordination with Finance and Engineering teams.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__process">Process</h4>
-                        <ul class="case-study__list">
-                            <li data-key="case-study-1__process-1">Analyzed telemetry with SQL/Python, quantified financial impact, and coordinated remediation across Engineering and Finance.</li>
-                        </ul>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__outcome">Outcome</h4>
-                        <p data-key="case-study-1__outcome">Recovered ~$500K in billing discrepancies and established ongoing monitoring practices to prevent future leakage.</p>
-                    </div>
-                </div>
-                <div class="case-study__skills">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">SQL</span>
-                    <span class="skill-tag">Data Analysis</span>
-                    <span class="skill-tag">Cross-Functional Leadership</span>
-                    <span class="skill-tag">Financial Acumen</span>
-                </div>
+                <p data-key="case-studies__intro">Selected examples of how I identify business problems, drive cross-functional execution, and deliver measurable outcomes.</p>
             </div>
+            <div class="impact-grid">
+                <details class="impact-card">
+                    <summary>
+                        <span class="case-topline"><span class="case-number">01</span><span class="case-tags"><span>AWS</span><span data-key="skill__data-analysis">DATA ANALYSIS</span></span></span>
+                        <span class="case-title" data-key="case-study-1__title">Customer Billing Incident Analysis & Resolution</span>
+                        <span class="case-metric">$500K</span>
+                        <span class="case-metric-label" data-key="case-study-1__metric">Customer billing incident resolved</span>
+                        <span class="case-prompt"><span class="when-closed" data-key="case-study__expand">Explore case study</span><span class="when-open" data-key="case-study__collapse">Close case study</span><span class="case-plus" aria-hidden="true"></span></span>
+                    </summary>
+                    <div class="case-content">
+                        <div class="case-block"><h3 data-key="case-study__problem">Problem</h3><p data-key="case-study-1__problem">A sensitive customer billing incident required a reliable reconstruction of historical usage and a defensible assessment of refund obligations across affected accounts.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__role">My Role</h3><p data-key="case-study-1__role">Led data analysis and remediation. Owned quantitative validation and cross-functional coordination with Finance and Engineering teams.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__process">Process</h3><ul><li data-key="case-study-1__process-1">Reconstructed historical usage patterns with SQL/Python, identified affected accounts, and established a data-driven process to determine accurate refund obligations.</li><li data-key="case-study-1__process-2">Quantified financial impact to secure leadership buy-in from Finance stakeholders.</li><li data-key="case-study-1__process-3">Coordinated remediation across Engineering and Finance.</li></ul></div>
+                        <div class="case-block"><h3 data-key="case-study__outcome">Outcome</h3><p data-key="case-study-1__outcome">Resolved a $500K customer billing incident and established a repeatable, data-driven approach for determining accurate refund obligations.</p></div>
+                        <div class="skill-list"><span>PYTHON</span><span>SQL</span><span data-key="skill__data-analysis">DATA ANALYSIS</span><span data-key="skill__cross-func">CROSS-FUNCTIONAL LEADERSHIP</span><span data-key="skill__financial-acumen">FINANCIAL ACUMEN</span></div>
+                    </div>
+                </details>
 
-            <!-- Case Study 2: ML CapEx -->
-            <div class="case-study-card">
-                <div class="case-study__header">
-                    <div class="case-study__meta">
-                        <span class="case-study__tag">AWS</span>
-                        <span class="case-study__tag">Machine Learning</span>
-                        <span class="case-study__tag">Cost Optimization</span>
+                <details class="impact-card">
+                    <summary>
+                        <span class="case-topline"><span class="case-number">02</span><span class="case-tags"><span>AWS</span><span data-key="skill__ml">MACHINE LEARNING</span></span></span>
+                        <span class="case-title" data-key="case-study-2__title">ML-Driven Cloud Capacity Optimization</span>
+                        <span class="case-metric">&gt;$2M</span>
+                        <span class="case-metric-label" data-key="case-study-2__metric">Annualized infrastructure savings</span>
+                        <span class="case-prompt"><span class="when-closed" data-key="case-study__expand">Explore case study</span><span class="when-open" data-key="case-study__collapse">Close case study</span><span class="case-plus" aria-hidden="true"></span></span>
+                    </summary>
+                    <div class="case-content">
+                        <div class="case-block"><h3 data-key="case-study__problem">Problem</h3><p data-key="case-study-2__problem">AWS Lambda's On-Demand Concurrency faced unpredictable capacity demand spikes, creating infrastructure cost and capacity-planning challenges.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__role">My Role</h3><p data-key="case-study-2__role">Built and validated forecasting models. Owned the feature engineering pipeline and back-testing methodology before production deployment.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__process">Process</h3><ul><li data-key="case-study-2__process-1">Engineered features on telemetry data and built/back-tested time-series forecasting models in Python.</li><li data-key="case-study-2__process-2">Built and back-tested time-series forecasting models in Python against historical data.</li><li data-key="case-study-2__process-3">Validated model accuracy and business impact before recommending production deployment.</li></ul></div>
+                        <div class="case-block"><h3 data-key="case-study__outcome">Outcome</h3><p data-key="case-study-2__outcome">Generated over $2M in annualized infrastructure savings by deploying forecasting models for AWS Lambda On-Demand Concurrency across four regions, covering ~30% of traffic.</p></div>
+                        <div class="skill-list"><span>PYTHON</span><span data-key="skill__ml">MACHINE LEARNING</span><span data-key="skill__forecasting">TIME-SERIES FORECASTING</span><span data-key="skill__feature-engineering">FEATURE ENGINEERING</span><span data-key="skill__cost-optimization">COST OPTIMIZATION</span></div>
                     </div>
-                    <h3 data-key="case-study-2__title">ML-Driven Cloud Capacity Optimization</h3>
-                    <div class="case-study__metric">
-                        <span class="metric-value">~$1.5M</span>
-                        <span class="metric-label" data-key="case-study-2__metric">Annual CapEx saved</span>
+                </details>
+
+                <details class="impact-card">
+                    <summary>
+                        <span class="case-topline"><span class="case-number">03</span><span class="case-tags"><span>AWS</span><span data-key="tag__infrastructure">INFRASTRUCTURE</span></span></span>
+                        <span class="case-title" data-key="case-study-3__title">Core Infrastructure Ownership in Cross-Functional Launch</span>
+                        <span class="case-metric case-metric-text" data-key="case-study-3__metric-value">ORG-WIDE</span>
+                        <span class="case-metric-label" data-key="case-study-3__metric">Best practices adopted</span>
+                        <span class="case-prompt"><span class="when-closed" data-key="case-study__expand">Explore case study</span><span class="when-open" data-key="case-study__collapse">Close case study</span><span class="case-plus" aria-hidden="true"></span></span>
+                    </summary>
+                    <div class="case-content">
+                        <div class="case-block"><h3 data-key="case-study__context">Context</h3><p data-key="case-study-3__context">AWS Lambda Managed Instances was a major product launch requiring coordination across multiple service teams with complex infrastructure dependencies.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__role">My Role</h3><p data-key="case-study-3__role">Owned a critical piece of the core infrastructure. Served as the subject matter expert (SME) for my domain across collaborating teams.</p></div>
+                        <div class="case-block"><h3 data-key="case-study__process">Process</h3><ul><li data-key="case-study-3__process-1">Resolved blocking dependencies across teams, authored org-wide best practices, and served as cross-team SME.</li><li data-key="case-study-3__process-2">Authored internal best practices that were adopted organization-wide beyond my immediate team.</li><li data-key="case-study-3__process-3">Served as the go-to expert for cross-team integration questions and technical alignment.</li></ul></div>
+                        <div class="case-block"><h3 data-key="case-study__outcome">Outcome</h3><p data-key="case-study-3__outcome">Successful launch of a major AWS feature. My best practices became organizational standards, reducing onboarding time for future cross-team projects.</p></div>
+                        <div class="skill-list"><span data-key="skill__infrastructure-ownership">INFRASTRUCTURE OWNERSHIP</span><span data-key="skill__collaboration">CROSS-FUNCTIONAL COLLABORATION</span><span data-key="skill__sme">SME & KNOWLEDGE SHARING</span><span data-key="skill__dependency">DEPENDENCY RESOLUTION</span><span data-key="skill__influence">INFLUENCE WITHOUT AUTHORITY</span></div>
                     </div>
-                </div>
-                <div class="case-study__body">
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__problem">Problem</h4>
-                        <p data-key="case-study-2__problem">Cloud capacity was either over-provisioned (wasting CapEx) or under-provisioned (risking outages). Annual waste was estimated in the millions with no data-driven planning.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__role">My Role</h4>
-                        <p data-key="case-study-2__role">Built and validated forecasting models. Owned the feature engineering pipeline and back-testing methodology before production deployment.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__process">Process</h4>
-                        <ul class="case-study__list">
-                            <li data-key="case-study-2__process-1">Engineered features on telemetry data and built/back-tested time-series forecasting models in Python.</li>
-                        </ul>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__outcome">Outcome</h4>
-                        <p data-key="case-study-2__outcome">Reduced annual CapEx by ~$1.5M through optimized capacity planning, with models maintaining high accuracy in production.</p>
-                    </div>
-                </div>
-                <div class="case-study__skills">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">Machine Learning</span>
-                    <span class="skill-tag">Time-Series Forecasting</span>
-                    <span class="skill-tag">Feature Engineering</span>
-                    <span class="skill-tag">Cost Optimization</span>
-                </div>
+                </details>
             </div>
+        </div>
+    </section>
 
-            <!-- Case Study 3: Lambda Cross-Functional -->
-            <div class="case-study-card">
-                <div class="case-study__header">
-                    <div class="case-study__meta">
-                        <span class="case-study__tag">AWS</span>
-                        <span class="case-study__tag">Infrastructure</span>
-                        <span class="case-study__tag">Cross-Functional</span>
-                    </div>
-                    <h3 data-key="case-study-3__title">Core Infrastructure Ownership in Cross-Functional Launch</h3>
-                    <div class="case-study__metric">
-                        <span class="metric-value">Org-Wide</span>
-                        <span class="metric-label" data-key="case-study-3__metric">Best practices adopted</span>
-                    </div>
-                </div>
-                <div class="case-study__body">
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__context">Context</h4>
-                        <p data-key="case-study-3__context">AWS Lambda Managed Instances was a major product launch requiring coordination across multiple service teams with complex infrastructure dependencies.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__role">My Role</h4>
-                        <p data-key="case-study-3__role">Owned a critical piece of the core infrastructure. Served as the subject matter expert (SME) for my domain across collaborating teams.</p>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__process">Process</h4>
-                        <ul class="case-study__list">
-                            <li data-key="case-study-3__process-1">Resolved blocking dependencies across teams, authored org-wide best practices, and served as cross-team SME.</li>
-                        </ul>
-                    </div>
-                    <div class="case-study__section">
-                        <h4 data-key="case-study__outcome">Outcome</h4>
-                        <p data-key="case-study-3__outcome">Successful launch of a major AWS feature. My best practices became organizational standards, reducing onboarding time for future cross-team projects.</p>
+    <section class="section section-muted" id="experience" aria-labelledby="experience-title">
+        <div class="container">
+            <div class="section-heading">
+                <div><span class="section-index">03 //</span><h2 id="experience-title" data-key="experience__about_me">Professional Summary</h2></div>
+                <p data-key="experience__intro_l1">Former <strong>AWS Software Engineer</strong>. Currently at <strong>BNU</strong> studying World Economics. Seeking <strong>Product Management</strong> roles in Tech & Finance.</p>
+            </div>
+            <div class="experience-layout">
+                <div class="experience-visual">
+                    <div class="topology-panel">
+                        <canvas id="experience-sphere" aria-hidden="true"></canvas>
+                        <span class="topology-label" data-key="experience__topology-label">FIG 03 // PRODUCT SYSTEMS</span>
+                        <span class="topology-hint" data-key="experience__topology-hint">SCROLL TO ROTATE // HOVER TO TILT</span>
                     </div>
                 </div>
-                <div class="case-study__skills">
-                    <span class="skill-tag">Infrastructure Ownership</span>
-                    <span class="skill-tag">Cross-Functional Collaboration</span>
-                    <span class="skill-tag">SME & Knowledge Sharing</span>
-                    <span class="skill-tag">Dependency Resolution</span>
-                    <span class="skill-tag">Influence Without Authority</span>
+                <div class="experience-content">
+                    <div class="experience-group">
+                        <h3 class="column-title" data-key="professional__header">Professional Experience</h3>
+                        <article class="timeline-item"><span class="timeline-date">2023.07 — 2025.09 // <span data-key="location__seattle">SEATTLE, USA</span></span><h4 data-key="professional__1__company">Amazon Web Services (AWS)</h4><p class="role-title" data-key="professional__1__title">Software Development Engineer</p><ul class="timeline-list"><li data-key="professional__1__bp1">Resolved a <strong>$500K customer billing incident</strong> by reconstructing historical usage patterns, identifying affected accounts, and establishing a data-driven refund assessment process.</li><li data-key="professional__1__bp2">Generated <strong>over $2M in annualized infrastructure savings</strong> with an ML-driven forecasting system for AWS Lambda On-Demand Concurrency, deployed across four regions (~30% of traffic).</li><li data-key="professional__1__bp3">Led cross-team execution for <strong>AWS Lambda Managed Instances</strong>. Resolved blocking dependencies and established org-wide best practices.</li></ul></article>
+                        <article class="timeline-item"><span class="timeline-date">2022.09 — 2023.05 // <span data-key="location__kunshan">KUNSHAN, CHINA</span></span><h4 data-key="professional__2__company">Duke Kunshan University</h4><p class="role-title" data-key="professional__2__title">Data Science Research Assistant</p><ul class="timeline-list"><li data-key="professional__2__bp1">Engineered and open-sourced a <strong>vision-language dataset</strong> with 10M+ text-image pairs.</li><li data-key="professional__2__bp2">Cut dataset size by <strong>50%</strong>, training time by <strong>60%</strong>, and GPU usage by <strong>90%</strong> with &lt;10% performance loss.</li><li data-key="professional__2__bp3">Built an automated <strong>DeFi asset management</strong> strategy using Deep Learning and Reinforcement Learning.</li><li data-key="professional__2__bp4">Achieved <strong>5% ROI</strong> through backtesting across historical market data.</li></ul></article>
+                        <article class="timeline-item"><span class="timeline-date">2021.06 — 2022.08 // <span data-key="location__durham">DURHAM, NC, USA</span></span><h4 data-key="professional__3__company">Duke University</h4><p class="role-title" data-key="professional__3__title">Research Assistant</p><ul class="timeline-list"><li data-key="professional__3__bp1">Identified barriers to social program enrollment for Hispanic immigrants through survey design and analysis.</li><li data-key="professional__3__bp2">Created data visualizations and presented findings at a community-focused conference.</li></ul></article>
+                    </div>
+                    <div class="experience-group">
+                        <h3 class="column-title" data-key="education__header">Education</h3>
+                        <article class="timeline-item"><span class="timeline-date">2025.09 — 2027.06</span><h4 data-key="school_1__name_l1">Beijing Normal University</h4><p data-key="school_1__subtitle">Master of World Economics</p><div class="timeline-meta"><span data-key="location__beijing">Beijing, China</span><span>GPA 3.80/4.00</span></div></article>
+                        <article class="timeline-item"><span class="timeline-date">2019.09 — 2023.05</span><h4 data-key="school_2__name">Duke Kunshan University</h4><p data-key="school_2__subtitle">B.Sc. in Data Science</p><div class="timeline-meta"><span data-key="location__kunshan">Kunshan, China</span><span>GPA 3.60/4.00</span></div></article>
+                        <article class="timeline-item"><span class="timeline-date">2019.09 — 2023.05</span><h4 data-key="school_3__name">Duke University</h4><p data-key="school_3__subtitle">B.Sc. in Interdisciplinary Studies</p><div class="timeline-meta"><span data-key="location__durham">Durham, NC, USA</span><span>GPA 3.60/4.00</span></div></article>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="projects section" id="projects">
-    <div class="container">
-        <h2 class="section-title" data-key="projects__header">Projects</h2>
-        <p class="section-subtitle" data-key="projects__intro">Products I've designed and built end-to-end — from identifying the problem to shipping a live product.</p>
-
-        <div class="project-card">
-            <div class="project-card__visuals">
-                <a class="project-card__visual" href="https://alpha.mandolearning.com" target="_blank" aria-label="MandoLearning live alpha">
-                    <img src="img/mandolearning-video-session.jpg" alt="MandoLearning video lesson with synced script and notes">
-                    <span class="project-card__badge" data-key="project-1__badge">Alpha · Live</span>
-                </a>
-                <a class="project-card__visual" href="https://alpha.mandolearning.com" target="_blank" aria-label="MandoLearning culture session">
-                    <img src="img/mandolearning-culture-session.jpg" alt="MandoLearning culture session">
-                </a>
+    <section class="section section-muted" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+            <div class="section-heading">
+                <div><span class="section-index">04 //</span><h2 id="projects-title" data-key="projects__header">Projects</h2></div>
+                <p data-key="projects__intro">Products I've designed and built end-to-end — from identifying the problem to shipping a live product.</p>
             </div>
-            <div class="project-card__content">
-                <div class="case-study__meta">
-                    <span class="case-study__tag">EdTech</span>
-                    <span class="case-study__tag" data-key="project-1__tag-0to1">0→1 Product</span>
-                    <span class="case-study__tag" data-key="project-1__tag-fullstack">Full-Stack</span>
+            <article class="project-card">
+                <div class="project-visuals">
+                    <a class="media-frame" style="--photo: url('img/mandolearning-video-session.jpg')" href="https://alpha.mandolearning.com" target="_blank" rel="noopener noreferrer" aria-label="MandoLearning live alpha">
+                        <img src="img/mandolearning-video-session.jpg" alt="MandoLearning video lesson with synced script and notes" width="2658" height="1338" loading="lazy">
+                        <span class="project-badge" data-key="project-1__badge">ALPHA · LIVE</span>
+                    </a>
+                    <a class="media-frame" style="--photo: url('img/mandolearning-culture-session.jpg')" href="https://alpha.mandolearning.com" target="_blank" rel="noopener noreferrer" aria-label="MandoLearning culture session">
+                        <img src="img/mandolearning-culture-session.jpg" alt="MandoLearning culture session" width="2658" height="1338" loading="lazy">
+                    </a>
                 </div>
-                <h3>MandoLearning</h3>
-                <p class="project-card__role-line" data-key="project-1__role-line">Founder & Solo Builder — Mandarin Learning Platform</p>
-                <div class="case-study__metric">
-                    <span class="metric-value">0→1</span>
-                    <span class="metric-label" data-key="project-1__metric">Designed, built & shipped solo</span>
+                <div class="project-copy">
+                    <div class="case-tags"><span>EDTECH</span><span data-key="project-1__tag-0to1">0→1 PRODUCT</span><span data-key="project-1__tag-fullstack">FULL-STACK</span></div>
+                    <h3>MandoLearning</h3>
+                    <p class="project-role" data-key="project-1__role-line">Founder & Solo Builder — Mandarin Learning Platform</p>
+                    <p class="project-metric">0→1</p>
+                    <p class="project-metric-label" data-key="project-1__metric">Designed, built & shipped solo</p>
+                    <details class="project-disclosure">
+                        <summary><span class="when-closed" data-key="project-1__expand">Explore the product breakdown</span><span class="when-open" data-key="case-study__collapse">Close case study</span><span class="case-plus" aria-hidden="true"></span></summary>
+                        <div class="case-content">
+                            <div class="case-block"><h4 data-key="case-study__problem">Problem</h4><p data-key="project-1__problem">Mandarin learning tools are fragmented — videos, notes, and flashcards live in separate apps, so new words never get systematically reviewed.</p></div>
+                            <div class="case-block"><h4 data-key="case-study__role">My Role</h4><p data-key="project-1__role">Founder & solo builder — wrote the PRD, designed the learning loop, built the full stack, shipped the alpha.</p></div>
+                            <div class="case-block"><h4 data-key="case-study__process">Process</h4><ul><li data-key="project-1__process-1">One closed loop: watch → save words → review flashcards → track stats.</li><li data-key="project-1__process-2">AWS infra as code (CDK): CloudFront + S3, auto-scaling Spring Boot, DynamoDB, serverless JWT auth; GitHub Actions CI/CD at ~$35/month.</li></ul></div>
+                            <div class="case-block"><h4 data-key="case-study__outcome">Outcome</h4><p data-key="project-1__outcome">Live alpha at alpha.mandolearning.com — 8 core features, 3 REST microservices.</p></div>
+                        </div>
+                    </details>
+                    <div class="skill-list"><span data-key="project-1__skill-strategy">PRODUCT STRATEGY</span><span data-key="project-1__skill-prd">PRD WRITING</span><span>JAVA / SPRING BOOT</span><span data-key="project-1__skill-aws">AWS (CDK, DYNAMODB, CLOUDFRONT)</span><span data-key="project-1__skill-cicd">CI/CD · GITHUB ACTIONS</span><span data-key="project-1__skill-ux">UX DESIGN</span></div>
+                    <a class="button button-primary project-link" href="https://alpha.mandolearning.com" target="_blank" rel="noopener noreferrer"><span data-key="project-1__cta">Visit the Live Alpha</span><span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="case-study__section">
-                    <h4 data-key="case-study__problem">Problem</h4>
-                    <p data-key="project-1__problem">Mandarin learning tools are fragmented — videos, notes, and flashcards live in separate apps, so new words never get systematically reviewed.</p>
-                </div>
-                <div class="case-study__section">
-                    <h4 data-key="case-study__role">My Role</h4>
-                    <p data-key="project-1__role">Founder & solo builder — wrote the PRD, designed the learning loop, built the full stack, shipped the alpha.</p>
-                </div>
-                <div class="case-study__section">
-                    <h4 data-key="case-study__process">Process</h4>
-                    <ul class="case-study__list">
-                        <li data-key="project-1__process-1">One closed loop: watch → save words → review flashcards → track stats.</li>
-                        <li data-key="project-1__process-2">AWS infra as code (CDK): CloudFront + S3, auto-scaling Spring Boot, DynamoDB, serverless JWT auth; GitHub Actions CI/CD at ~$35/month.</li>
-                    </ul>
-                </div>
-                <div class="case-study__section">
-                    <h4 data-key="case-study__outcome">Outcome</h4>
-                    <p data-key="project-1__outcome">Live alpha at alpha.mandolearning.com — 8 core features, 3 REST microservices.</p>
-                </div>
-                <div class="case-study__skills">
-                    <span class="skill-tag" data-key="project-1__skill-strategy">Product Strategy</span>
-                    <span class="skill-tag" data-key="project-1__skill-prd">PRD Writing</span>
-                    <span class="skill-tag">Java / Spring Boot</span>
-                    <span class="skill-tag" data-key="project-1__skill-aws">AWS (CDK, DynamoDB, CloudFront)</span>
-                    <span class="skill-tag" data-key="project-1__skill-cicd">CI/CD · GitHub Actions</span>
-                    <span class="skill-tag" data-key="project-1__skill-ux">UX Design</span>
-                </div>
-                <a href="https://alpha.mandolearning.com" target="_blank" class="btn-primary project-card__cta" data-key="project-1__cta">Visit the Live Alpha ↗</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+        <div class="container">
+            <div class="section-heading compact"><div><span class="section-index">05 //</span><h2 id="publications-title" data-key="publications__header">Research & Publications</h2></div></div>
+            <div class="publication-grid">
+                <article class="publication-card"><div class="card-meta"><span>IEEE CONFERENCE</span><span>2022</span></div><h3 data-key="publication__1__title">A Data Science Pipeline for Algorithmic Trading: A Comparative Study of Applications for Finance and Cryptoeconomics</h3><p data-key="publication__1__author">L. Zhang, T. Wu, S. Lahrichi, C.G. Salas-Flores, J. Li</p><p class="publication-journal" data-key="publication__1__journal">2022 IEEE International Conference on Blockchain</p><a class="text-link" href="https://ieeexplore.ieee.org/abstract/document/9881799" target="_blank" rel="noopener noreferrer"><span data-key="publication__view">View publication</span><span aria-hidden="true">↗</span></a></article>
+                <article class="publication-card"><div class="card-meta"><span>ICML WORKSHOP</span><span>2023</span></div><h3 data-key="publication__2__title">Making Text-Image Connection Formal and Practical</h3><p data-key="publication__2__author">L. Zhang, C.G. Salas-Flores, D. Zou</p><p class="publication-journal" data-key="publication__2__journal">Neural Compression Workshop at ICML 2023</p><a class="text-link" href="https://openreview.net/forum?id=IC7rwlzk9g" target="_blank" rel="noopener noreferrer"><span data-key="publication__view">View publication</span><span aria-hidden="true">↗</span></a></article>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="publications section" id="publications">
-    <div class="container">
-        <h2 class="section-title" data-key="publications__header">Research & Publications</h2>
-        <div class="publications__grid">
-            <div class="pub-card">
-                <div class="pub-meta">
-                    <span class="pub-tag">IEEE Conference</span>
-                    <span class="date">2022</span>
-                </div>
-                <h3 data-key="publication__1__title">A Data Science Pipeline for Algorithmic Trading: A Comparative Study of Applications for Finance and Cryptoeconomics</h3>
-                <p class="pub-authors" data-key="publication__1__author">L. Zhang, T. Wu, S. Lahrichi, C.G. Salas-Flores, J. Li</p>
-                <p class="pub-journal" data-key="publication__1__journal">2022 IEEE International Conference on Blockchain</p>
-                <a href="https://ieeexplore.ieee.org/abstract/document/9881799" class="pub-link" target="_blank">View Publication ↗</a>
-            </div>
-
-            <div class="pub-card">
-                <div class="pub-meta">
-                    <span class="pub-tag">ICML Workshop</span>
-                    <span class="date">2023</span>
-                </div>
-                <h3 data-key="publication__2__title">Making Text-Image Connection Formal and Practical</h3>
-                <p class="pub-authors" data-key="publication__2__author">L. Zhang, C.G. Salas-Flores, D. Zou</p>
-                <p class="pub-journal" data-key="publication__2__journal">Neural Compression Workshop at ICML 2023</p>
-                <a href="https://openreview.net/forum?id=IC7rwlzk9g" class="pub-link" target="_blank">View Publication ↗</a>
+    <section class="section section-muted" id="certifications" aria-labelledby="certifications-title">
+        <div class="container">
+            <div class="section-heading compact"><div><span class="section-index">06 //</span><h2 id="certifications-title" data-key="certifications__header">Certifications</h2></div></div>
+            <div class="certification-grid">
+                <article class="certification-card"><span class="cert-code">HSK</span><div><h3 data-key="cert__hsk__title">HSK 4 Chinese Proficiency (253/300)</h3><p data-key="cert__hsk__issuer">CTI</p><span class="timeline-date">2026.07</span></div></article>
+                <article class="certification-card"><span class="cert-code">IBT</span><div><h3 data-key="cert__toefl__title">TOEFL iBT (118/120)</h3><p data-key="cert__toefl__issuer">ETS</p><span class="timeline-date">2026.06</span></div></article>
+                <article class="certification-card"><span class="cert-code">C</span><div><h3 data-key="cert__cpp__title">Advanced Programming in C</h3><p data-key="cert__cpp__issuer">Peking University</p><span class="timeline-date">2020</span></div></article>
+                <article class="certification-card"><span class="cert-code">AI</span><div><h3 data-key="cert__ai__title">IBM AI Engineering</h3><p data-key="cert__ai__issuer">IBM</p><span class="timeline-date">2020</span></div></article>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="certifications section" id="certifications">
-    <div class="container">
-        <h2 class="section-title" data-key="certifications__header">Certifications</h2>
-        <div class="cert-grid">
-            <div class="cert-card">
-                <div class="cert-icon-fa"><i class="fa-solid fa-earth-asia"></i></div>
-                <div class="cert-info">
-                    <h4 data-key="cert__hsk__title">HSK 4 Chinese Proficiency (253/300)</h4>
-                    <p data-key="cert__hsk__issuer">Confucius Institute</p>
-                    <span class="cert-date">Issued July 2026</span>
-                </div>
-            </div>
-            <div class="cert-card">
-                <div class="cert-icon-fa"><i class="fas fa-spell-check"></i></div>
-                <div class="cert-info">
-                    <h4 data-key="cert__toefl__title">TOEFL iBT (118/120)</h4>
-                    <p data-key="cert__toefl__issuer">ETS</p>
-                    <span class="cert-date">Issued June 2026</span>
-                </div>
-            </div>
-            <div class="cert-card">
-                <div class="cert-icon-fa"><i class="fas fa-code"></i></div>
-                <div class="cert-info">
-                    <h4 data-key="cert__cpp__title">Advanced Programming in C++</h4>
-                    <p data-key="cert__cpp__issuer">Peking University, Coursera</p>
-                    <span class="cert-date">Issued 2020</span>
-                </div>
-            </div>
-
-            <div class="cert-card">
-                <div class="cert-icon-fa"><i class="fas fa-brain"></i></div>
-                <div class="cert-info">
-                    <h4 data-key="cert__ai__title">IBM AI Engineering</h4>
-                    <p data-key="cert__ai__issuer">IBM, Coursera</p>
-                    <span class="cert-date">Issued 2020</span>
-                </div>
+    <section class="section" id="awards" aria-labelledby="awards-title">
+        <div class="container">
+            <div class="section-heading compact"><div><span class="section-index">07 //</span><h2 id="awards-title" data-key="awards__header">Honors & Awards</h2></div></div>
+            <div class="awards-list">
+                <article class="award-row"><span class="row-index">01 // 2025</span><div><h3 data-key="award__1__title">Full Merit Scholarship: <strong>Silk-Road Muduo</strong></h3><p class="award-meta">BEIJING NORMAL UNIVERSITY</p></div><p data-key="award__1__desc">Prestigious scholarship awarded for <strong>academic excellence</strong> and high-potential research in global economics.</p></article>
+                <article class="award-row"><span class="row-index">02 // 2022</span><div><h3 data-key="award__2__title">Duke Hackathon (2nd Place)</h3><p class="award-meta">MAJOR LEAGUE HACKING (MLH)</p></div><p data-key="award__2__desc">Developed 'Blinder Resume,' an <strong>AI-driven tool</strong> leveraging GPT-3 to mitigate unconscious bias in the recruitment process.</p></article>
+                <article class="award-row"><span class="row-index">03 // 2020</span><div><h3 data-key="award__3__title">National Finalist: Alibaba GET Global Challenge</h3><p class="award-meta">ALIBABA BUSINESS SCHOOL</p></div><p data-key="award__3__desc">Architected a mental health platform, advancing to the <strong>China National Finals</strong> among 250+ competing teams.</p></article>
+                <article class="award-row"><span class="row-index">04 // 2019—20</span><div><h3 data-key="award__4__title">Dean's List</h3><p class="award-meta">DUKE KUNSHAN UNIVERSITY</p></div><p data-key="award__4__desc">Academic distinction awarded for maintaining a GPA within the <strong>top 10%</strong> of the cohort.</p></article>
+                <article class="award-row"><span class="row-index">05 // 2019—23</span><div><h3 data-key="award__5__title">Full Tuition Merit Scholarship</h3><p class="award-meta">DUKE KUNSHAN UNIVERSITY</p></div><p data-key="award__5__desc">Four-year competitive scholarship covering <strong>100% of undergraduate tuition</strong> based on academic merit.</p></article>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="awards section" id="awards">
-    <div class="container">
-        <h2 class="section-title" data-key="awards__header">Honors & Awards</h2>
-        <div class="awards-timeline">
-
-            <div class="award-item">
-                <div class="award-icon-wrapper">
-                    <i class="fas fa-medal"></i>
-                </div>
-                <div class="award-content">
-                    <h4 data-key="award__1__title">Full Merit Scholarship: Silk-Road Muduo</h4>
-                    <p class="award-meta">Beijing Normal University | 2025</p>
-                    <p data-key="award__1__desc">Awarded for academic excellence and research potential.</p>
-                </div>
-            </div>
-
-            <div class="award-item">
-                <div class="award-icon-wrapper">
-                    <i class="fas fa-trophy"></i>
-                </div>
-                <div class="award-content">
-                    <h4 data-key="award__2__title">Duke Hackathon 2nd Place</h4>
-                    <p class="award-meta">Major League Hacking (MLH) | 2022</p>
-                    <p data-key="award__2__desc">Built "Blinder Resume," an AI-driven hiring tool designed to eliminate unconscious bias.</p>
-                </div>
-            </div>
-
-            <div class="award-item">
-                <div class="award-icon-wrapper">
-                    <i class="fas fa-trophy"></i>
-                </div>
-                <div class="award-content">
-                    <h4 data-key="award__3__title">National Finalist: Alibaba GET Global Challenge</h4>
-                    <p class="award-meta">Alibaba Business School | 2020</p>
-                    <p data-key="award__3__desc">Developed a mental health platform; outperformed 250+ teams to reach the China National Finals.</p>
-                </div>
-            </div>
-
-            <div class="award-item">
-                <div class="award-icon-wrapper">
-                    <i class="fas fa-award"></i>
-                </div>
-                <div class="award-content">
-                    <h4 data-key="award__4__title">Dean's List</h4>
-                    <p class="award-meta">Duke Kunshan University | 2019, 2020</p>
-                    <p data-key="award__4__desc">Recognized for maintaining a GPA within the top 10% of the cohort.</p>
-                </div>
-            </div>
-
-            <div class="award-item">
-                <div class="award-icon-wrapper">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div class="award-content">
-                    <h4 data-key="award__5__title">Full Tuition Scholarship</h4>
-                    <p class="award-meta">Duke Kunshan University | 2019 – 2023</p>
-                    <p data-key="award__5__desc">Four-year merit-based scholarship covering 100% of tuition expenses.</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section class="skills-tools section" id="skills-tools">
-    <div class="container">
-        <h2 class="section-title" data-key="skills__header">Skills & Tools</h2>
-        <div class="skills__grid">
-            <div class="skills__category">
-                <div class="skills__cat-header">
-                    <i class="fas fa-bullseye"></i>
-                    <h3 data-key="skills__cat-product">Product Management</h3>
-                </div>
-                <div class="skills__tags">
-                    <span class="skill-tag" data-key="skill__product-strategy">Product Strategy</span>
-                    <span class="skill-tag" data-key="skill__roadmapping">Roadmapping</span>
-                    <span class="skill-tag" data-key="skill__ab-testing">A/B Testing</span>
-                    <span class="skill-tag" data-key="skill__user-research">User Research</span>
-                    <span class="skill-tag" data-key="skill__prd">PRD Writing</span>
-                    <span class="skill-tag" data-key="skill__stakeholder">Stakeholder Management</span>
-                    <span class="skill-tag" data-key="skill__metrics">Metrics & Analytics</span>
-                </div>
-            </div>
-            <div class="skills__category">
-                <div class="skills__cat-header">
-                    <i class="fas fa-code"></i>
-                    <h3 data-key="skills__cat-data">Data & Engineering</h3>
-                </div>
-                <div class="skills__tags">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">SQL</span>
-                    <span class="skill-tag" data-key="skill__data-analysis">Data Analysis</span>
-                    <span class="skill-tag" data-key="skill__ml">Machine Learning</span>
-                    <span class="skill-tag" data-key="skill__dl">Deep Learning</span>
-                    <span class="skill-tag" data-key="skill__forecasting">Time-Series Forecasting</span>
-                    <span class="skill-tag">AWS (Lambda, S3, etc.)</span>
-                </div>
-            </div>
-            <div class="skills__category">
-                <div class="skills__cat-header">
-                    <i class="fas fa-tools"></i>
-                    <h3 data-key="skills__cat-tools">Tools</h3>
-                </div>
-                <div class="skills__tags">
-                    <span class="skill-tag">Jira</span>
-                    <span class="skill-tag">Confluence</span>
-                    <span class="skill-tag">Git</span>
-                    <span class="skill-tag">Excel</span>
-                </div>
-            </div>
-            <div class="skills__category">
-                <div class="skills__cat-header">
-                    <i class="fas fa-language"></i>
-                    <h3 data-key="skills__cat-languages">Languages</h3>
-                </div>
-                <div class="skills__tags">
-                    <span class="skill-tag" data-key="skill__lang-en">English (Native)</span>
-                    <span class="skill-tag" data-key="skill__lang-es">Spanish (Native)</span>
-                    <span class="skill-tag" data-key="skill__lang-zh">Mandarin Chinese (Professional)</span>
-                </div>
-            </div>
-            <div class="skills__category">
-                <div class="skills__cat-header">
-                    <i class="fas fa-users"></i>
-                    <h3 data-key="skills__cat-soft">Soft Skills</h3>
-                </div>
-                <div class="skills__tags">
-                    <span class="skill-tag" data-key="skill__cross-func">Cross-Functional Leadership</span>
-                    <span class="skill-tag" data-key="skill__bilingual-comm">Bilingual Communication</span>
-                    <span class="skill-tag" data-key="skill__global-team">Global Team Collaboration</span>
-                </div>
+    <section class="section section-muted" id="skills-tools" aria-labelledby="skills-title">
+        <div class="container">
+            <div class="section-heading compact"><div><span class="section-index">08 //</span><h2 id="skills-title" data-key="skills__header">Skills & Tools</h2></div></div>
+            <div class="skills-grid">
+                <article class="skill-category"><span class="row-index">01</span><h3 data-key="skills__cat-product">Product Management</h3><div class="skill-list"><span data-key="skill__product-strategy">PRODUCT STRATEGY</span><span data-key="skill__roadmapping">ROADMAPPING</span><span data-key="skill__ab-testing">A/B TESTING</span><span data-key="skill__user-research">USER RESEARCH</span><span data-key="skill__prd">PRD WRITING</span><span data-key="skill__stakeholder">STAKEHOLDER MANAGEMENT</span><span data-key="skill__metrics">METRICS & ANALYTICS</span></div></article>
+                <article class="skill-category"><span class="row-index">02</span><h3 data-key="skills__cat-data">Data & Engineering</h3><div class="skill-list"><span>PYTHON</span><span>SQL</span><span data-key="skill__data-analysis">DATA ANALYSIS</span><span data-key="skill__ml">MACHINE LEARNING</span><span data-key="skill__dl">DEEP LEARNING</span><span data-key="skill__forecasting">TIME-SERIES FORECASTING</span><span>AWS · LAMBDA · S3</span></div></article>
+                <article class="skill-category"><span class="row-index">03</span><h3 data-key="skills__cat-tools">Tools</h3><div class="skill-list"><span>JIRA</span><span>CONFLUENCE</span><span>GIT</span><span>EXCEL</span></div></article>
+                <article class="skill-category"><span class="row-index">04</span><h3 data-key="skills__cat-languages">Languages</h3><div class="skill-list"><span data-key="skill__lang-en">ENGLISH (NATIVE)</span><span data-key="skill__lang-es">SPANISH (NATIVE)</span><span data-key="skill__lang-zh">MANDARIN CHINESE (PROFESSIONAL)</span></div></article>
+                <article class="skill-category"><span class="row-index">05</span><h3 data-key="skills__cat-soft">Soft Skills</h3><div class="skill-list"><span data-key="skill__cross-func">CROSS-FUNCTIONAL LEADERSHIP</span><span data-key="skill__bilingual-comm">BILINGUAL COMMUNICATION</span><span data-key="skill__global-team">GLOBAL TEAM COLLABORATION</span></div></article>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="funfacts section" id="funfacts">
-    <div class="container">
-        <h2 class="section-title" data-key="funfacts__header">Beyond the Code</h2>
-        <p class="section-subtitle" data-key="beyond__intro">The person behind the product — how diverse experiences shape my approach to building and leading.</p>
-        <div class="facts__grid">
-            <div class="fact-card">
-                <div class="fact-image">
-                    <img src="img/icons/dance_icon.jpg" alt="Street Dance">
-                </div>
-                <h3 data-key="facts__street-dance">Street Dance</h3>
-                <p data-key="facts__street-dance__content">3+ years of competitive breakdancing taught me discipline, creativity under pressure, and performing in high-stakes environments.</p>
-            </div>
-            <div class="fact-card">
-                <div class="fact-image">
-                    <img src="img/icons/travel_icon.jpg" alt="Traveling">
-                </div>
-                <h3 data-key="facts__traveling">Global Explorer</h3>
-                <p data-key="facts__traveling__content">Living across Asia and the Americas shaped my ability to navigate cultural differences — a skill I apply daily in cross-functional product teams.</p>
-            </div>
-            <div class="fact-card">
-                <div class="fact-image">
-                    <img src="img/icons/mandarin_icon.jpg" alt="Languages">
-                </div>
-                <h3 data-key="facts__mandarin">Multilingual</h3>
-                <p data-key="facts__mandarin__content">Learning Mandarin to professional fluency (HSK 4) reflects my commitment to deep cultural immersion, not just surface-level adaptation.</p>
+    <section class="section" id="funfacts" aria-labelledby="funfacts-title">
+        <div class="container">
+            <div class="section-heading"><div><span class="section-index">09 //</span><h2 id="funfacts-title" data-key="funfacts__header">Beyond the Code</h2></div><p data-key="beyond__intro">The person behind the product — how diverse experiences shape my approach to building and leading.</p></div>
+            <div class="facts-grid">
+                <article class="fact-card"><div class="media-frame" style="--photo: url('img/icons/dance_icon.jpg')"><img src="img/icons/dance_icon.jpg" alt="Street Dance" data-alt-key="facts__street-dance" width="2459" height="2459" loading="lazy"></div><span class="row-index">01</span><h3 data-key="facts__street-dance">Street Dance</h3><p data-key="facts__street-dance__content">Competitive breakdancer. Discipline, creativity, high-stakes performance.</p></article>
+                <article class="fact-card"><div class="media-frame" style="--photo: url('img/icons/travel_icon.jpg')"><img src="img/icons/travel_icon.jpg" alt="Traveling" data-alt-key="facts__traveling" width="2751" height="2751" loading="lazy"></div><span class="row-index">02</span><h3 data-key="facts__traveling">Global Explorer</h3><p data-key="facts__traveling__content">Lived in 3 countries. Cross-cultural collaboration is second nature.</p></article>
+                <article class="fact-card"><div class="media-frame" style="--photo: url('img/icons/mandarin_icon.jpg')"><img src="img/icons/mandarin_icon.jpg" alt="Languages" data-alt-key="facts__mandarin" width="2450" height="2450" loading="lazy"></div><span class="row-index">03</span><h3 data-key="facts__mandarin">Multilingual</h3><p data-key="facts__mandarin__content">HSK 4 Mandarin. Deep cultural immersion, not just language.</p></article>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="contact section" id="contact">
-    <div class="container contact-card">
-        <h2 data-key="contact__header">Get in touch</h2>
-        <p data-key="contact__message">Looking for PM opportunities in Tech & Finance.</p>
-
-        <div class="contact-icons">
-            <a href="https://www.linkedin.com/in/carlosgsalas/" class="contact-icon-btn" target="_blank" aria-label="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="mailto:yuseicarlos2560@protonmail.com" class="contact-icon-btn" aria-label="Email">
-                <i class="fas fa-envelope"></i>
-            </a>
-            <a href="https://github.com/yuseicarlos2560" class="contact-icon-btn" target="_blank" aria-label="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://scholar.google.com/citations?user=gQjksxMAAAAJ" class="contact-icon-btn" target="_blank" aria-label="Google Scholar">
-                <i class="fas fa-graduation-cap"></i>
-            </a>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+            <div><span class="section-index">10 //</span><h2 id="contact-title" data-key="contact__header">Get in Touch</h2><p data-key="contact__message">Open to <strong>Product Management</strong> opportunities in Tech & Finance.</p></div>
+            <div class="contact-actions">
+                <a class="button button-inverse" href="mailto:yuseicarlos2560@protonmail.com">yuseicarlos2560@protonmail.com <span aria-hidden="true">↗</span></a>
+                <div class="contact-links"><a href="https://www.linkedin.com/in/carlosgsalas/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/yuseicarlos2560" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://scholar.google.com/citations?user=gQjksxMAAAAJ" target="_blank" rel="noopener noreferrer">GOOGLE SCHOLAR ↗</a></div>
+                <p class="wechat">WECHAT // YUSEICARLOS</p>
+            </div>
         </div>
+    </section>
+</main>
 
-        <div class="wechat-container">
-            <p><i class="fab fa-weixin"></i> WeChat: YUSEICARLOS</p>
-        </div>
-    </div>
-</section>
-
-<footer class="footer">
-    <p>© 2026 Carlos Gustavo Salas Flores. All rights reserved.</p>
+<footer class="site-footer">
+    <div class="container footer-inner"><p data-key="footer__rights">© 2026 Carlos Gustavo Salas Flores. All rights reserved.</p><div><button class="text-button" type="button" data-open-notes data-key="nav__notes">Notes</button><a href="#home" data-key="footer__top">Back to top ↑</a></div></div>
 </footer>
 
-<a href="javascript:void(0)" onclick="toggleNotes()" class="notes-link" data-key="nav__notes">Notes</a>
-
-<div id="notesModal" class="modal">
-    <div class="modal-content">
-        <div class="modal-header">
-            <h2 data-key="notes__header">Knowledge Repository</h2>
-            <span class="close-btn" onclick="toggleNotes()">&times;</span>
-        </div>
-        <div class="modal-body">
-            <p class="modal-intro" data-key="notes__intro">A collection of academic insights and technical documentation from my studies at BNU and Duke.</p>
-            <div class="notes-grid">
-                <div class="note-item">
-                    <h5><i class="fas fa-chart-pie"></i> World Economics</h5>
-                    <ul class="exp-list">
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2026BeijingNormalUniversityEconometricsNotes.pdf" target="_blank">Econometrics</a></li>
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2026BeijingNormalUniversityInternationalFInanceNotes.pdf" target="_blank">International Finance</a></li>
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2025IntroductionToChinaPaper.pdf" target="_blank">Contemporary China Project: American Silver in China</a></li>
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2025InternationalEconomicsNotes.pdf" target="_blank">International Economics: Whoever owns the resources has the power</a></li>
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/FinalProjectEconometrics2026Spring.pdf" target="_blank">Econometrics Project: Mexican Cartels Influence in Local Economies</a></li>
-                    </ul>
-                </div>
-                <div class="note-item">
-                    <h5><i class="fas fa-database"></i> Data Science</h5>
-                    <ul class="exp-list">
-                        <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/DKUStats303Notes.pdf" target="_blank">Statistical Machine Learning</a></li>
-                        <li><a href="#">Advanced Linear Algebra</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+<dialog class="notes-dialog" id="notes-dialog" aria-labelledby="notes-title">
+    <div class="dialog-header"><h2 id="notes-title" data-key="notes__header">Knowledge Repository</h2><button class="dialog-close" type="button" data-close-notes data-aria-key="notes__close" aria-label="Close notes">×</button></div>
+    <p class="dialog-intro" data-key="notes__intro">A collection of academic insights and technical documentation from my studies at BNU and Duke.</p>
+    <div class="notes-grid">
+        <section><h3 data-key="notes__economics">World Economics</h3><ul>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2026BeijingNormalUniversityEconometricsNotes.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__econometrics">Econometrics ↗</a></li>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2026BeijingNormalUniversityInternationalFInanceNotes.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__finance">International Finance ↗</a></li>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2025IntroductionToChinaPaper.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__china">Contemporary China Project: American Silver in China ↗</a></li>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/2025InternationalEconomicsNotes.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__international-economics">International Economics ↗</a></li>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/FinalProjectEconometrics2026Spring.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__econometrics-project">Econometrics Project: Mexican Cartels Influence in Local Economies ↗</a></li>
+        </ul></section>
+        <section><h3 data-key="notes__data-science">Data Science</h3><ul>
+            <li><a href="https://cgsalas-documents.s3.ap-southeast-1.amazonaws.com/personal-portfolio/DKUStats303Notes.pdf" target="_blank" rel="noopener noreferrer" data-key="notes__stats">Statistical Machine Learning ↗</a></li>
+            <li class="note-unavailable"><span data-key="notes__linear-algebra">Advanced Linear Algebra</span><span data-key="notes__on-request">ON REQUEST</span></li>
+        </ul></section>
     </div>
-</div>
-
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>

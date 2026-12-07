@@ -27,33 +27,33 @@ Target: Recruiters at international/foreign big tech firms in mainland China (e.
 A case study format is the gold standard for PM portfolios. It demonstrates:
 1. **Problem-first thinking** — PMs don't just build; they identify problems worth solving.
 2. **Process rigor** — Shows you can work through ambiguity using frameworks.
-3. **Quantified outcomes** — Big tech loves metrics. $500K and $1.5M are attention-grabbing numbers.
+3. **Quantified outcomes** — Big tech loves metrics. $500K and $2M are attention-grabbing numbers.
 4. **Stakeholder management** — Critical for China tech where cross-team alignment is notoriously difficult.
 
-### Case Study 1: Billing Anomaly Detection ($500K Recovery)
-**Framing:** Not "I wrote Python scripts" but "I identified a systemic revenue leakage problem and built a solution."
+### Case Study 1: Customer Billing Incident ($500K)
+**Framing:** Not "I wrote Python scripts" but "I resolved a sensitive customer billing incident through rigorous data analysis."
 
 **Structure:**
-- **Problem:** AWS had a billing discrepancy pattern across large-scale usage datasets that was costing ~$500K annually. No systematic monitoring existed.
+- **Problem:** A sensitive customer billing incident required reconstructing historical usage patterns, identifying affected accounts, and determining accurate refund obligations.
 - **My Role:** Led the data analysis and remediation effort. Owned the quantitative validation and cross-functional coordination with Finance and Engineering.
 - **Process:**
-  - Used SQL + Python to analyze telemetry and identify anomaly patterns.
-  - Quantified the financial impact to secure buy-in from Finance leadership.
-  - Coordinated remediation across Engineering (to fix root cause) and Finance (to reconcile accounts).
-- **Outcome:** Recovered ~$500K in billing discrepancies. Established ongoing monitoring practices.
+  - Used SQL + Python to reconstruct historical usage patterns and identify affected accounts.
+  - Established a data-driven process to determine accurate refund obligations.
+  - Coordinated remediation across Engineering and Finance.
+- **Outcome:** Resolved a $500K customer billing incident and established a repeatable refund assessment process.
 - **Skills demonstrated:** Data analysis, financial acumen, cross-functional leadership, problem identification.
 
-### Case Study 2: Time-Series Forecasting for Cloud Capacity ($1.5M CapEx Savings)
-**Framing:** Not "I built a model" but "I used ML to optimize a business-critical resource allocation problem."
+### Case Study 2: ML Forecasting for Lambda On-Demand Concurrency ($2M+ Annualized Savings)
+**Framing:** Not "I built a model" but "I used ML to address unpredictable capacity demand and reduce infrastructure costs."
 
 **Structure:**
-- **Problem:** Cloud capacity was either over-provisioned (wasting CapEx) or under-provisioned (risking outages). Annual waste estimated in the millions.
+- **Problem:** AWS Lambda's On-Demand Concurrency faced unpredictable capacity demand spikes, creating infrastructure cost and capacity-planning challenges.
 - **My Role:** Built and validated forecasting models. Owned the feature engineering pipeline and back-testing methodology.
 - **Process:**
   - Applied feature engineering on telemetry data to improve model inputs.
   - Built and back-tested time-series forecasting models in Python.
-  - Validated model accuracy against historical data before production deployment.
-- **Outcome:** Reduced annual CapEx by ~$1.5M through optimized capacity planning.
+  - Deployed models across four regions, covering approximately 30% of traffic.
+- **Outcome:** Generated over $2M in annualized infrastructure savings.
 - **Skills demonstrated:** ML/AI application to business problems, data-driven decision making, cost optimization, technical depth.
 
 ### Case Study 3: AWS Lambda Managed Instances (Supporting Experience — NOT a "directed" claim)
@@ -162,7 +162,7 @@ with a live link and a product screenshot (`img/mandolearning-video-session.jpg`
 
 | Section | Action | Priority |
 |---------|--------|----------|
-| Product Case Studies | Add 3 case studies (Billing, ML CapEx, Lambda cross-functional) | 🔴 Critical |
+| Product Case Studies | Add 3 case studies (Billing, ML forecasting, Lambda cross-functional) | 🔴 Critical |
 | Skills & Tools | Add new categorized section | 🔴 High |
 | Personal Brand | Rename and reframe Fun Facts | 🟡 Medium |
 | Chinese Translation | Optimize terminology and flow | 🟡 Medium |
